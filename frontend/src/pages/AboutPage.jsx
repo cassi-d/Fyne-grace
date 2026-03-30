@@ -26,34 +26,6 @@ const AboutPage = () => {
     },
   ];
 
-  const timeline = [
-    {
-      year: '2009',
-      title: 'Foundation',
-      description: 'Fyne Grace Health Services was founded with a mission to serve our community.',
-    },
-    {
-      year: '2012',
-      title: 'Expansion',
-      description: 'Expanded services to include in-home support and transportation.',
-    },
-    {
-      year: '2016',
-      title: 'Veteran Services',
-      description: 'Launched dedicated support programs for veterans and their families.',
-    },
-    {
-      year: '2020',
-      title: 'DDA Programs',
-      description: 'Introduced comprehensive DDA support services to better serve our community.',
-    },
-    {
-      year: 'Today',
-      title: 'Growing Strong',
-      description: 'Continuing to expand our reach and impact with over 200+ care professionals.',
-    },
-  ];
-
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -69,19 +41,19 @@ const AboutPage = () => {
                 About Fyne Grace
               </span>
               <h1 className="heading-xl mb-6" data-testid="about-title">
-                A Legacy of{' '}
+                Dedicated to{' '}
                 <span className="text-fyne-primary">Compassionate Care</span>
               </h1>
               <p className="body-text mb-6">
-                For over 15 years, Fyne Grace Health Services has been a trusted partner 
-                in healthcare support for families and individuals throughout our community. 
-                Our journey began with a simple belief: everyone deserves access to quality, 
-                compassionate care.
+                Fyne Grace Health Services was founded with a clear purpose: to provide 
+                quality, compassionate healthcare support for families and individuals 
+                throughout our community. We believe everyone deserves access to 
+                personalized care that treats them like family.
               </p>
               <p className="body-text">
-                Today, we continue that mission with a dedicated team of healthcare 
-                professionals who bring warmth, expertise, and genuine care to every 
-                person we serve.
+                Our team of dedicated healthcare professionals brings expertise, warmth, 
+                and genuine care to every person we serve. We're committed to making 
+                a meaningful difference in the lives of those who trust us with their care.
               </p>
             </motion.div>
             <motion.div
@@ -187,63 +159,6 @@ const AboutPage = () => {
                 </p>
               </motion.div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Timeline Section */}
-      <section className="section-padding bg-white">
-        <div className="container-padding">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-center max-w-2xl mx-auto mb-16"
-          >
-            <span className="overline-text mb-4 block">Our Journey</span>
-            <h2 className="heading-lg mb-6" data-testid="journey-title">
-              Growing Together Since 2009
-            </h2>
-            <p className="body-text">
-              From humble beginnings to a trusted community partner, our journey 
-              reflects our commitment to continuous growth and improvement.
-            </p>
-          </motion.div>
-
-          <div className="relative">
-            {/* Timeline line */}
-            <div className="absolute left-1/2 transform -translate-x-1/2 h-full w-0.5 bg-fyne-border hidden md:block" />
-
-            <div className="space-y-12">
-              {timeline.map((item, index) => (
-                <motion.div
-                  key={item.year}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: index * 0.1 }}
-                  className={`flex flex-col md:flex-row items-center gap-8 ${
-                    index % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'
-                  }`}
-                >
-                  <div className={`flex-1 ${index % 2 === 0 ? 'md:text-right' : 'md:text-left'}`}>
-                    <div className="bg-fyne-bg rounded-2xl p-6">
-                      <span className="text-fyne-primary font-heading font-bold text-2xl">
-                        {item.year}
-                      </span>
-                      <h3 className="font-heading text-xl font-semibold text-fyne-text mt-2 mb-2">
-                        {item.title}
-                      </h3>
-                      <p className="text-fyne-text-secondary font-body text-sm">
-                        {item.description}
-                      </p>
-                    </div>
-                  </div>
-                  <div className="w-4 h-4 bg-fyne-primary rounded-full flex-shrink-0 z-10 hidden md:block" />
-                  <div className="flex-1 hidden md:block" />
-                </motion.div>
-              ))}
-            </div>
           </div>
         </div>
       </section>

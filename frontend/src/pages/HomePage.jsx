@@ -47,9 +47,9 @@ const HomePage = () => {
   ];
 
   const stats = [
-    { value: '15+', label: 'Years Experience' },
-    { value: '5,000+', label: 'Clients Served' },
-    { value: '200+', label: 'Care Professionals' },
+    { value: '50+', label: 'Dedicated Staff' },
+    { value: '500+', label: 'Clients Served' },
+    { value: '6', label: 'Core Services' },
     { value: '98%', label: 'Satisfaction Rate' },
   ];
 
@@ -128,7 +128,7 @@ const HomePage = () => {
                 </div>
                 <div>
                   <p className="font-heading font-semibold text-fyne-text">Trusted Care</p>
-                  <p className="text-sm text-fyne-text-secondary">Since 2009</p>
+                  <p className="text-sm text-fyne-text-secondary">For Your Family</p>
                 </div>
               </motion.div>
             </motion.div>
