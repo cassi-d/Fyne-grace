@@ -1,0 +1,93 @@
+{
+  "theme": "light",
+  "archetype": "Organic & Earthy",
+  "colors": {
+    "background": "#F7F9F5",
+    "surface": "#FFFFFF",
+    "primary": "#4A7C59",
+    "primary_hover": "#3C6649",
+    "secondary": "#7BAFD4",
+    "secondary_hover": "#649CC7",
+    "text_primary": "#1A2E22",
+    "text_secondary": "#5C6B62",
+    "border": "#E2E8E4",
+    "accent": "#E8AA42"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Manrope",
+    "h1": "text-5xl md:text-6xl tracking-tight font-medium text-text_primary",
+    "h2": "text-4xl md:text-5xl tracking-tight font-medium text-text_primary",
+    "h3": "text-2xl md:text-3xl font-medium text-text_primary",
+    "body": "text-base md:text-lg leading-relaxed text-text_secondary",
+    "button": "text-base font-semibold tracking-wide",
+    "overline": "text-sm uppercase tracking-[0.2em] text-primary font-semibold"
+  },
+  "spacing_and_layout": {
+    "section_padding": "py-20 md:py-32",
+    "container_padding": "px-6 md:px-12 lg:px-24 mx-auto max-w-7xl",
+    "border_radius": "rounded-3xl",
+    "grid_system": "Bento grid for services: mix of col-span-12, col-span-8, and col-span-4 to create asymmetry rather than a boring 3x2 grid."
+  },
+  "components": {
+    "header": "Glassmorphism, backdrop-blur-xl bg-white/80, sticky top-0 z-50, border-b border-border/50. Navigation links must be visible on desktop.",
+    "hero": "Large expressive image on the right or as a background with max bg-black/30 overlay. Text must be perfectly readable. High padding. Soft organic shapes.",
+    "cards": "Surface white, rounded-3xl, shadow-[0_8px_30px_rgb(0,0,0,0.04)], p-8. On hover: -translate-y-1, shadow-lg transition-all duration-300.",
+    "buttons": "Primary: bg-primary text-white hover:bg-primary_hover rounded-full px-8 py-4. Secondary: bg-white text-primary border border-border hover:bg-background rounded-full px-8 py-4.",
+    "contact_form": "Use Shadcn UI. Inputs should have rounded-xl, border-border, focus:ring-2 focus:ring-primary/20. Button should span full width."
+  },
+  "media": {
+    "hero_image": {
+      "url": "https://images.pexels.com/photos/18459702/pexels-photo-18459702.jpeg",
+      "alt": "Caregiver interacting warmly with an elderly patient",
+      "placement": "Home Page Hero Section"
+    },
+    "abstract_background": {
+      "url": "https://images.pexels.com/photos/2078266/pexels-photo-2078266.jpeg",
+      "alt": "Soft green gradient background",
+      "placement": "Section backgrounds, call-to-action sections, footer"
+    },
+    "service_field_nursing": {
+      "url": "https://images.unsplash.com/photo-1770134223774-13b735e29201",
+      "alt": "Smiling medical professional in scrubs",
+      "placement": "Services Section - Field Nursing"
+    },
+    "service_in_home_support": {
+      "url": "https://images.pexels.com/photos/9893512/pexels-photo-9893512.jpeg",
+      "alt": "Nurse assisting an elderly man",
+      "placement": "Services Section - In-Home Support / DDA"
+    },
+    "service_veteran_support": {
+      "url": "https://images.pexels.com/photos/7468041/pexels-photo-7468041.jpeg",
+      "alt": "Smiling military veteran standing proudly",
+      "placement": "Services Section - Veteran Support"
+    },
+    "service_transportation": {
+      "url": "https://images.unsplash.com/photo-1758219944702-29211c7afc24",
+      "alt": "Medical transport van",
+      "placement": "Services Section - Transportation"
+    },
+    "about_us_image": {
+      "url": "https://images.unsplash.com/photo-1765896387377-e293914d1e69",
+      "alt": "Two women laughing together indoors",
+      "placement": "About Us Page"
+    }
+  },
+  "motion_and_interactions": {
+    "hover_states": "All interactive elements must change state visibly. Buttons text color remains visible (e.g. hover:text-white).",
+    "page_load": "Framer motion for subtle fade-in and slide-up (y: 20 -> y: 0) on text content.",
+    "accessibility": "Ensure all interactive elements have focus states (focus:ring-2 focus:ring-primary)."
+  },
+  "instructions_to_main_agent": [
+    "Set up a React application with react-router-dom to handle multiple pages: Home, About Us, Services, and Contact.",
+    "Import Outfit and Manrope fonts from Google Fonts in index.css and apply them via Tailwind config.",
+    "Configure the tailwind.config.js to include the custom color palette provided above.",
+    "Build the UI focusing on a warm, human-centric 'Organic & Earthy' feel. Avoid generic SaaS styling.",
+    "Use framer-motion for smooth page transitions and scroll animations.",
+    "Install lucide-react for all iconography.",
+    "Implement the Contact form using Shadcn UI Form, Input, and Textarea, saving data locally or mocking a DB save.",
+    "Use standard HTML/Tailwind for structural layout components (do not use generic Shadcn Cards for marketing sections unless heavily customized).",
+    "Always use the media URLs provided in this guideline instead of placeholders.",
+    "Add 'data-testid' to all buttons, navigation links, and form inputs for testing purposes."
+  ]
+}
