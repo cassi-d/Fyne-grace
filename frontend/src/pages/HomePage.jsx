@@ -213,7 +213,7 @@ const HomePage = () => {
                 className="rounded-3xl w-full h-[400px] object-cover"
                 data-testid="mission-image"
               />
-              <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-fyne-secondary/20 rounded-3xl -z-10" />
+              <div className="absolute -bottom-6 -right-6 w-48 h-48 bg-[#89cff0]/30 rounded-3xl -z-10" />
             </motion.div>
           </div>
         </div>

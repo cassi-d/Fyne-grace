@@ -128,15 +128,15 @@ const AboutPage = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="bg-fyne-secondary rounded-3xl p-10 text-white"
+              className="bg-[#89cff0] rounded-3xl p-10"
             >
-              <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
-                <Eye className="w-7 h-7 text-white" />
+              <div className="w-14 h-14 bg-fyne-text/10 rounded-2xl flex items-center justify-center mb-6">
+                <Eye className="w-7 h-7 text-fyne-text" />
               </div>
-              <h3 className="font-heading text-2xl font-semibold mb-4" data-testid="vision-heading">
+              <h3 className="font-heading text-2xl font-semibold mb-4 text-fyne-text" data-testid="vision-heading">
                 Our Vision
               </h3>
-              <p className="text-white/90 font-body leading-relaxed">
+              <p className="text-fyne-text/80 font-body leading-relaxed">
                 To be the most trusted healthcare support partner in our community, 
                 recognized for our unwavering commitment to compassionate care, 
                 innovation, and positive impact on the lives we touch.
