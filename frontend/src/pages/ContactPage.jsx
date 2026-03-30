@@ -198,7 +198,7 @@ const ContactPage = () => {
                     </p>
                     <Button
                       onClick={() => setIsSubmitted(false)}
-                      className="bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-8 py-3"
+                      className="bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-8 py-3"
                       data-testid="send-another-btn"
                     >
                       Send Another Message
@@ -300,7 +300,7 @@ const ContactPage = () => {
                     <Button
                       type="submit"
                       disabled={isSubmitting}
-                      className="w-full bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full py-4 font-body font-semibold transition-all duration-300 flex items-center justify-center gap-2 h-14"
+                      className="w-full bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full py-4 font-body font-semibold transition-all duration-300 flex items-center justify-center gap-2 h-14"
                       data-testid="submit-btn"
                     >
                       {isSubmitting ? (
@@ -338,7 +338,7 @@ const ContactPage = () => {
             </p>
             <a
               href="tel:+1234567890"
-              className="inline-flex items-center gap-3 bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
+              className="inline-flex items-center gap-3 bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
               data-testid="call-cta-btn"
             >
               <Phone className="w-5 h-5" />

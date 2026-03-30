@@ -108,7 +108,7 @@ const AboutPage = () => {
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              className="bg-fyne-primary rounded-3xl p-10 text-white"
+              className="bg-fyne-secondary rounded-3xl p-10 text-white"
             >
               <div className="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-6">
                 <Target className="w-7 h-7 text-white" />
@@ -128,7 +128,7 @@ const AboutPage = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="bg-[#89cff0] rounded-3xl p-10"
+              className="bg-fyne-primary rounded-3xl p-10"
             >
               <div className="w-14 h-14 bg-fyne-text/10 rounded-2xl flex items-center justify-center mb-6">
                 <Eye className="w-7 h-7 text-fyne-text" />
@@ -315,10 +315,10 @@ const AboutPage = () => {
             viewport={{ once: true }}
             className="text-center max-w-3xl mx-auto"
           >
-            <h2 className="heading-lg text-white mb-6" data-testid="about-cta-title">
+            <h2 className="heading-lg text-fyne-text mb-6" data-testid="about-cta-title">
               Join Our Family of Care
             </h2>
-            <p className="text-white/80 font-body text-lg mb-8">
+            <p className="text-fyne-text/80 font-body text-lg mb-8">
               Whether you're seeking care for yourself or a loved one, or looking 
               to join our team of dedicated professionals, we'd love to hear from you.
             </p>
@@ -326,7 +326,7 @@ const AboutPage = () => {
               <Link
                 to="/contact"
                 data-testid="about-cta-contact"
-                className="bg-white text-fyne-primary hover:bg-fyne-bg rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
+                className="bg-fyne-text text-white hover:bg-fyne-text/90 rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
               >
                 Contact Us
                 <ArrowRight className="w-5 h-5" />
@@ -334,7 +334,7 @@ const AboutPage = () => {
               <Link
                 to="/services"
                 data-testid="about-cta-services"
-                className="bg-transparent text-white border-2 border-white hover:bg-white hover:text-fyne-primary rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
+                className="bg-transparent text-fyne-text border-2 border-fyne-text hover:bg-fyne-text hover:text-white rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
               >
                 Explore Services
               </Link>

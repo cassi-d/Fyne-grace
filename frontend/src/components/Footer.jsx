@@ -28,7 +28,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-6" data-testid="footer-logo">
               <div className="w-10 h-10 bg-fyne-primary rounded-full flex items-center justify-center">
-                <Heart className="w-5 h-5 text-white" />
+                <Heart className="w-5 h-5 text-fyne-text" />
               </div>
               <div className="flex flex-col">
                 <span className="font-heading font-semibold text-white text-lg leading-tight">

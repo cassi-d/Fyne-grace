@@ -171,7 +171,7 @@ const ServicesPage = () => {
                   <Link
                     to="/contact"
                     data-testid={`service-contact-${service.id}`}
-                    className="inline-flex items-center gap-2 bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-6 py-3 font-body font-semibold text-sm transition-all duration-300"
+                    className="inline-flex items-center gap-2 bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-6 py-3 font-body font-semibold text-sm transition-all duration-300"
                   >
                     Inquire About This Service
                     <ArrowRight className="w-4 h-4" />
@@ -271,10 +271,10 @@ const ServicesPage = () => {
             viewport={{ once: true }}
             className="text-center max-w-3xl mx-auto"
           >
-            <h2 className="heading-lg text-white mb-6" data-testid="services-cta-title">
+            <h2 className="heading-lg text-fyne-text mb-6" data-testid="services-cta-title">
               Ready to Experience Our Care?
             </h2>
-            <p className="text-white/80 font-body text-lg mb-8">
+            <p className="text-fyne-text/80 font-body text-lg mb-8">
               Contact us today to learn more about our services and how we can 
               support you or your loved ones.
             </p>
@@ -282,7 +282,7 @@ const ServicesPage = () => {
               <Link
                 to="/contact"
                 data-testid="services-cta-contact"
-                className="bg-white text-fyne-primary hover:bg-fyne-bg rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
+                className="bg-fyne-text text-white hover:bg-fyne-text/90 rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
               >
                 Get Started
                 <ArrowRight className="w-5 h-5" />
@@ -290,7 +290,7 @@ const ServicesPage = () => {
               <a
                 href="tel:+1234567890"
                 data-testid="services-cta-phone"
-                className="bg-transparent text-white border-2 border-white hover:bg-white hover:text-fyne-primary rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
+                className="bg-transparent text-fyne-text border-2 border-fyne-text hover:bg-fyne-text hover:text-white rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
               >
                 <Phone className="w-5 h-5" />
                 (123) 456-7890

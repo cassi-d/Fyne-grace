@@ -29,7 +29,7 @@ const Header = () => {
             data-testid="logo-link"
           >
             <div className="w-10 h-10 bg-fyne-primary rounded-full flex items-center justify-center">
-              <Heart className="w-5 h-5 text-white" />
+              <Heart className="w-5 h-5 text-fyne-text" />
             </div>
             <div className="flex flex-col">
               <span className="font-heading font-semibold text-fyne-text text-lg leading-tight">
@@ -78,7 +78,7 @@ const Header = () => {
             <Link
               to="/contact"
               data-testid="header-contact-btn"
-              className="bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-6 py-2.5 font-body font-semibold text-sm transition-all duration-300"
+              className="bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-6 py-2.5 font-body font-semibold text-sm transition-all duration-300"
             >
               Get in Touch
             </Link>
@@ -133,7 +133,7 @@ const Header = () => {
                 <Link
                   to="/contact"
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className="block text-center bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-6 py-3 font-body font-semibold transition-all duration-300"
+                  className="block text-center bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-6 py-3 font-body font-semibold transition-all duration-300"
                 >
                   Get in Touch
                 </Link>

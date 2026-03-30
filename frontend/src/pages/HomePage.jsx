@@ -87,7 +87,7 @@ const HomePage = () => {
                 <Link
                   to="/services"
                   data-testid="hero-services-btn"
-                  className="bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
+                  className="bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-8 py-4 font-body font-semibold transition-all duration-300 flex items-center gap-2"
                 >
                   Explore Our Services
                   <ArrowRight className="w-5 h-5" />
@@ -149,10 +149,10 @@ const HomePage = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="text-center"
               >
-                <p className="font-heading font-bold text-4xl md:text-5xl text-white mb-2">
+                <p className="font-heading font-bold text-4xl md:text-5xl text-fyne-text mb-2">
                   {stat.value}
                 </p>
-                <p className="font-body text-white/80 text-sm">{stat.label}</p>
+                <p className="font-body text-fyne-text/70 text-sm">{stat.label}</p>
               </motion.div>
             ))}
           </div>
@@ -267,7 +267,7 @@ const HomePage = () => {
             <Link
               to="/services"
               data-testid="view-all-services"
-              className="inline-flex items-center gap-2 bg-fyne-primary text-white hover:bg-fyne-primary-hover rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
+              className="inline-flex items-center gap-2 bg-fyne-primary text-fyne-text hover:bg-fyne-primary-hover rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
             >
               View All Services
               <ArrowRight className="w-5 h-5" />
@@ -290,10 +290,10 @@ const HomePage = () => {
             viewport={{ once: true }}
             className="text-center max-w-3xl mx-auto"
           >
-            <h2 className="heading-lg text-white mb-6" data-testid="cta-title">
+            <h2 className="heading-lg text-fyne-text mb-6" data-testid="cta-title">
               Ready to Experience Compassionate Care?
             </h2>
-            <p className="text-white/80 font-body text-lg mb-8">
+            <p className="text-fyne-text/80 font-body text-lg mb-8">
               Let us help you or your loved ones receive the quality healthcare support 
               you deserve. Contact us today to discuss your needs.
             </p>
@@ -301,14 +301,14 @@ const HomePage = () => {
               <Link
                 to="/contact"
                 data-testid="cta-contact-btn"
-                className="bg-white text-fyne-primary hover:bg-fyne-bg rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
+                className="bg-fyne-text text-white hover:bg-fyne-text/90 rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
               >
                 Get Started Today
               </Link>
               <a
                 href="tel:+1234567890"
                 data-testid="cta-phone-btn"
-                className="bg-transparent text-white border-2 border-white hover:bg-white hover:text-fyne-primary rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
+                className="bg-transparent text-fyne-text border-2 border-fyne-text hover:bg-fyne-text hover:text-white rounded-full px-8 py-4 font-body font-semibold transition-all duration-300"
               >
                 Call (123) 456-7890
               </a>
